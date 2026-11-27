@@ -7,12 +7,6 @@
   I enjoy turning ideas into practical, user-friendly solutions, from writing code and designing interfaces to keeping systems running smoothly.
 </p>
 
-<p align="center">
-  <a href="https://myat-thu-hein.vercel.app"><img src="https://img.shields.io/badge/Portfolio-myat--thu--hein.vercel.app-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio: myat-thu-hein.vercel.app"/></a>
-  <a href="https://www.linkedin.com/in/myat-thu-hein-56a6a1383/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
-  <a href="mailto:myatthuhein2883@gmail.com"><img src="https://img.shields.io/badge/Email-myatthuhein2883%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: myatthuhein2883@gmail.com"/></a>
-</p>
-
 <p align="center">🟢 <b>Open to internship opportunities</b></p>
 
 ---
