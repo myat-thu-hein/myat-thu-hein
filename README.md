@@ -7,8 +7,6 @@
   I build and deploy full-stack web apps with Next.js, React, TypeScript, NestJS, FastAPI and PostgreSQL, including real-time updates, authentication, payments, caching and AI features.
 </p>
 
-<p align="center">🟢 <b>Available for an internship · June – September 2027 (4 months)</b></p>
-
 ---
 
 ## 👨‍💻 About me
