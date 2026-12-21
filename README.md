@@ -1,132 +1,100 @@
-<h1 align="center">Hi, I'm Myat Thu Hein 👋</h1>
-
-<h3 align="center">Software Engineer · Full-Stack · AI-powered Apps</h3>
+<!--
+  The images in assets/ are generated: edit scripts/readme-assets/generate.mjs
+  and run "npm run build" in that folder (see its README).
+-->
 
 <p align="center">
-  Third-year Computer Science student at <b>Rangsit University</b>, Thailand</b>.<br/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Myat Thu Hein — Software Engineer · Full-Stack · AI-powered Apps"></picture>
+</p>
+
+<p align="center">
+  Third-year Computer Science student at <b>Rangsit University</b>, Thailand.<br/>
   I build and deploy full-stack apps with React, Next.js, TypeScript, Node.js, NestJS, Python and PostgreSQL, and I build AI into them, including an AI interview coach that gives learners scored feedback.
 </p>
 
----
-
-## 👨‍💻 About me
-
-- 🎓 **B.Sc. Computer Science** at Rangsit University, third year, expected graduation **2028**
-- 📍 Based in **Pathum Thani, Thailand**
-- 💼 **Focus:** full-stack software development, AI-powered apps and UI/UX design
-- 🗣️ **Languages:** Burmese (native) · English (intermediate)
-
-## 🚀 Featured projects
-
-| Project | What it does | Built with |
-| --- | --- | --- |
-| **AI Interview Coach**<br/>[Live demo](https://ai-interview-coach-zeta-ten.vercel.app/) · [Code](https://github.com/myat-thu-hein/AI-Interview-Coach) | Practise job interviews with an AI interviewer, by voice or text, and get an honest, scored feedback report with quotes from your own answers and improved example answers. | Next.js · React · TypeScript · Tailwind CSS · PostgreSQL · Drizzle ORM · Auth.js · Vercel AI SDK · Recharts |
-| **DocChat**<br/>Chat with Your Documents<br/>[Live demo](https://docchat-phi-nine.vercel.app/) · [Code](https://github.com/myat-thu-hein/docchat) | Upload PDFs, Word files and notes, ask questions in plain language, and get streamed AI answers that cite the exact page they came from. | RAG · local embedding model · cross-encoder re-ranker · Claude API · Vercel · Render |
-| **ShopShare**<br/>AI Multi-vendor Marketplace<br/>[Live demo](https://shop-share-iota.vercel.app/) · [Code](https://github.com/myat-thu-hein/ShopShare) | A multi-vendor marketplace where shoppers describe what they want in their own words; it turns the sentence into filters, searches every store at once and shows what it understood. | Next.js · NestJS · TypeScript · Tailwind CSS · PostgreSQL · pgvector · Prisma · Redis · Stripe |
-| **SmartPOS**<br/>Real-time POS & Restaurant Management<br/>[Live demo](https://smartpos-jade.vercel.app/) · [Code](https://github.com/myat-thu-hein/SmartPOS) | A real-time point of sale and restaurant management system with explainable AI: demand forecasting, stock-out prediction, smart reorder suggestions and add-on recommendations. | Next.js · React · TypeScript · Tailwind CSS · Python · FastAPI · PostgreSQL · Server-Sent Events · Docker |
-
-More screenshots and details are on my **[portfolio](https://myat-thu-hein.vercel.app/#projects)**.
-
-## 🛠️ Skills
-
-**Languages**
-
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS3"/>
+<p align="center">
+  <a href="https://myat-thu-hein.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-portfolio-dark.svg"><img src="assets/button-portfolio-light.svg" height="44" alt="Portfolio"></picture></a>
+  <a href="https://www.linkedin.com/in/myat-thu-hein"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><img src="assets/button-linkedin-light.svg" height="44" alt="LinkedIn"></picture></a>
+  <a href="mailto:myatthuhein2883@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-email-dark.svg"><img src="assets/button-email-light.svg" height="44" alt="Email"></picture></a>
+  <a href="https://myat-thu-hein.vercel.app/cv/Myat-Thu-Hein-Resume-FullStack.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-resume-dark.svg"><img src="assets/button-resume-light.svg" height="44" alt="Resume (PDF)"></picture></a>
 </p>
 
-**Frontend**
+<br/>
 
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
-</p>
-
-Responsive design
-
-**Backend**
-
-<p>
-  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS"/>
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
-</p>
-
-RESTful APIs · Server-Sent Events · authentication (Auth.js, JWT)
-
-**Databases**
-
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma"/>
-  <img src="https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black" alt="Drizzle ORM"/>
-</p>
-
-pgvector
-
-**AI integration**
-
-<p>
-  <img src="https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude API"/>
-  <img src="https://img.shields.io/badge/Vercel_AI_SDK-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel AI SDK"/>
-</p>
-
-LLM APIs · RAG · embeddings and vector search
-
-**Tools & DevOps**
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
-  <img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" alt="Render"/>
-</p>
-
-**UI/UX design**
-
-<p>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
-</p>
-
-User research · personas · journey mapping · wireframing · prototyping · usability testing · design systems
-
-## 🏅 Certifications
-
-- **IBM Full Stack Software Developer** (IBM) · [View credential](https://coursera.org/verify/professional-cert/GI782N26GC4P)
-- **Linux System Administration** (Edureka) · [View credential](https://www.coursera.org/account/accomplishments/specialization/certificate/39W6Z82AI9JY)
-- **Google IT Support** (Google) · [View credential](https://www.coursera.org/account/accomplishments/professional-cert/certificate/UZGPTQ2LAIJ0)
-- **Network Fundamentals** (Cisco) · [View credential](https://www.coursera.org/account/accomplishments/specialization/certificate/JU9VQ4S77RT2)
-- **Google UX Design** (Google) · [View credential](https://www.coursera.org/account/accomplishments/professional-cert/certificate/VCUGKB0BK79D)
-
-## 🤝 Let's connect
-
-I'm looking for a Software Engineer internship and always happy to talk about projects, learning or collaboration.
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-about-dark.svg"><img src="assets/heading-about-light.svg" width="100%" alt="About me"></picture></p>
 
 <p align="center">
-  <a href="https://myat-thu-hein.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/myat-thu-hein"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
-  <a href="mailto:myatthuhein2883@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://myat-thu-hein.vercel.app/cv/Myat-Thu-Hein-Resume-FullStack.pdf"><img src="https://img.shields.io/badge/Resume-PDF-334155?style=for-the-badge" alt="Resume (PDF)"/></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me: Software Engineer · Full-Stack · AI-powered Apps. B.Sc. Computer Science, third year, Rangsit University, expected graduation 2028. Based in Pathum Thani, Thailand. Languages: Burmese, English."></picture>
 </p>
 
-<p align="center"><i>Learning continuously. Building consistently. Growing one project at a time.</i></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-stack-dark.svg"><img src="assets/heading-stack-light.svg" width="100%" alt="Tech stack"></picture></p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack — Languages: TypeScript, JavaScript, Python, SQL, Java, HTML5, CSS3. Frontend: React, Next.js, Tailwind CSS, responsive design. Backend: Node.js, NestJS, Express.js, FastAPI, Django, RESTful APIs, Server-Sent Events, Auth.js, JWT. Databases: PostgreSQL, MySQL, MongoDB, Redis, Prisma, Drizzle ORM, pgvector. AI integration: LLM APIs, Claude API, Vercel AI SDK, RAG, embeddings, vector search. Tools & DevOps: Git, GitHub, Docker, Linux, Vercel, Render. UI/UX design: Figma, user research, personas, journey mapping, wireframing, prototyping, usability testing, design systems."></picture>
+</p>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-projects-dark.svg"><img src="assets/heading-projects-light.svg" width="100%" alt="Featured projects"></picture></p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ai-interview-coach-zeta-ten.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ai-interview-coach-dark.svg"><img src="assets/project-ai-interview-coach-light.svg" width="100%" alt="AI Interview Coach — screenshot"></picture></a>
+<p>Practise job interviews with an AI interviewer, by voice or text, and get an honest, scored feedback report with quotes from your own answers and improved example answers.</p>
+<p><a href="https://ai-interview-coach-zeta-ten.vercel.app/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/myat-thu-hein/AI-Interview-Coach">Source code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://docchat-phi-nine.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-docchat-dark.svg"><img src="assets/project-docchat-light.svg" width="100%" alt="DocChat — screenshot"></picture></a>
+<p>Upload PDFs, Word files and notes, ask questions in plain language, and get streamed AI answers that cite the exact page they came from.</p>
+<p><a href="https://docchat-phi-nine.vercel.app/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/myat-thu-hein/docchat">Source code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://shop-share-iota.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-shopshare-dark.svg"><img src="assets/project-shopshare-light.svg" width="100%" alt="ShopShare — screenshot"></picture></a>
+<p>A multi-vendor marketplace where shoppers describe what they want in their own words; it turns the sentence into filters, searches every store at once and shows what it understood.</p>
+<p><a href="https://shop-share-iota.vercel.app/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/myat-thu-hein/ShopShare">Source code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://smartpos-jade.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-smartpos-dark.svg"><img src="assets/project-smartpos-light.svg" width="100%" alt="SmartPOS — screenshot"></picture></a>
+<p>A real-time point of sale and restaurant management system with explainable AI: demand forecasting, stock-out prediction, smart reorder suggestions and add-on recommendations.</p>
+<p><a href="https://smartpos-jade.vercel.app/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/myat-thu-hein/SmartPOS">Source code</a></p>
+</td>
+</tr>
+</table>
+
+<p align="center">More screenshots and details are on my <a href="https://myat-thu-hein.vercel.app/#projects"><b>portfolio</b></a>.</p>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-certifications-dark.svg"><img src="assets/heading-certifications-light.svg" width="100%" alt="Certifications"></picture></p>
+
+<p align="center">
+  <a href="https://coursera.org/verify/professional-cert/GI782N26GC4P"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-ibm-dark.svg"><img src="assets/cert-ibm-light.svg" width="32%" alt="IBM Full Stack Software Developer (IBM) — view credential"></picture></a>
+  <a href="https://www.coursera.org/account/accomplishments/specialization/certificate/39W6Z82AI9JY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-linux-dark.svg"><img src="assets/cert-linux-light.svg" width="32%" alt="Linux System Administration (Edureka) — view credential"></picture></a>
+  <a href="https://www.coursera.org/account/accomplishments/professional-cert/certificate/UZGPTQ2LAIJ0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-google-it-dark.svg"><img src="assets/cert-google-it-light.svg" width="32%" alt="Google IT Support (Google) — view credential"></picture></a>
+</p>
+<p align="center">
+  <a href="https://www.coursera.org/account/accomplishments/specialization/certificate/JU9VQ4S77RT2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-cisco-dark.svg"><img src="assets/cert-cisco-light.svg" width="32%" alt="Network Fundamentals (Cisco) — view credential"></picture></a>
+  <a href="https://www.coursera.org/account/accomplishments/professional-cert/certificate/VCUGKB0BK79D"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-google-ux-dark.svg"><img src="assets/cert-google-ux-light.svg" width="32%" alt="Google UX Design (Google) — view credential"></picture></a>
+</p>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-contributions-dark.svg"><img src="assets/heading-contributions-light.svg" width="100%" alt="Contributions"></picture></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myat-thu-hein/myat-thu-hein/output/github-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/myat-thu-hein/myat-thu-hein/output/github-snake.svg"/>
   <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/myat-thu-hein/myat-thu-hein/output/github-snake.svg"/>
 </picture>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-connect-dark.svg"><img src="assets/heading-connect-light.svg" width="100%" alt="Let's connect"></picture></p>
+
+<p align="center">I'm looking for a Software Engineer internship and always happy to talk about projects, learning or collaboration.</p>
+
+<p align="center">
+  <a href="https://myat-thu-hein.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-portfolio-dark.svg"><img src="assets/button-portfolio-light.svg" height="44" alt="Portfolio"></picture></a>
+  <a href="https://www.linkedin.com/in/myat-thu-hein"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><img src="assets/button-linkedin-light.svg" height="44" alt="LinkedIn"></picture></a>
+  <a href="mailto:myatthuhein2883@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-email-dark.svg"><img src="assets/button-email-light.svg" height="44" alt="Email"></picture></a>
+  <a href="https://myat-thu-hein.vercel.app/cv/Myat-Thu-Hein-Resume-FullStack.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-resume-dark.svg"><img src="assets/button-resume-light.svg" height="44" alt="Resume (PDF)"></picture></a>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img src="assets/footer-light.svg" width="100%" alt="Learning continuously. Building consistently. Growing one project at a time."></picture>
+</p>
