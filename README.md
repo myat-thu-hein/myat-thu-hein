@@ -4,7 +4,7 @@
 -->
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Myat Thu Hein — Software Engineer · Full-Stack · AI-powered Apps"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Myat Thu Hein — Software Engineer · Full-Stack · UX Designer"></picture>
 </p>
 
 <p align="center">
