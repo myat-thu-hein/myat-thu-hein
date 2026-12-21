@@ -86,7 +86,7 @@
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-connect-dark.svg"><img src="assets/heading-connect-light.svg" width="100%" alt="Let's connect"></picture></p>
 
-<p align="center">I'm looking for a Software Engineer internship and always happy to talk about projects, learning or collaboration.</p>
+<p align="center">I'm always happy to talk about projects, learning or collaboration.</p>
 
 <p align="center">
   <a href="https://myat-thu-hein.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-portfolio-dark.svg"><img src="assets/button-portfolio-light.svg" height="44" alt="Portfolio"></picture></a>
