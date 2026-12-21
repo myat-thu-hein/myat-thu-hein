@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Myat Thu Hein 👋</h1>
 
-<h3 align="center">Software Engineer Intern · Full-Stack · AI-powered Apps</h3>
+<h3 align="center">Software Engineer · Full-Stack · AI-powered Apps</h3>
 
 <p align="center">
   Third-year Computer Science student at <b>Rangsit University</b>, Thailand, seeking a <b>Software Engineer internship</b>.<br/>
