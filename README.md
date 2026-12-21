@@ -3,7 +3,7 @@
 <h3 align="center">Software Engineer · Full-Stack · AI-powered Apps</h3>
 
 <p align="center">
-  Third-year Computer Science student at <b>Rangsit University</b>, Thailand, seeking a <b>Software Engineer internship</b>.<br/>
+  Third-year Computer Science student at <b>Rangsit University</b>, Thailand</b>.<br/>
   I build and deploy full-stack apps with React, Next.js, TypeScript, Node.js, NestJS, Python and PostgreSQL, and I build AI into them, including an AI interview coach that gives learners scored feedback.
 </p>
 
