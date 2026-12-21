@@ -91,6 +91,8 @@ User research · personas · journey mapping · wireframing · prototyping · us
 - **IBM Full Stack Software Developer** (IBM) · [View credential](https://coursera.org/verify/professional-cert/GI782N26GC4P)
 - **Google UX Design** (Google) · [View credential](https://www.coursera.org/account/accomplishments/professional-cert/certificate/VCUGKB0BK79D)
 - **Linux System Administration** (Edureka) · [View credential](https://www.coursera.org/account/accomplishments/specialization/certificate/39W6Z82AI9JY)
+- **Google IT Support** (Google) · [View credential](https://www.coursera.org/account/accomplishments/professional-cert/certificate/UZGPTQ2LAIJ0)
+- **Network Fundamentals** (Cisco) · [View credential](https://www.coursera.org/account/accomplishments/specialization/certificate/JU9VQ4S77RT2)
 
 ## 🤝 Let's connect
 
