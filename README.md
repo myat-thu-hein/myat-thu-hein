@@ -14,7 +14,7 @@
 - 🎓 **B.Sc. Computer Science** at Rangsit University, third year, expected graduation **2028**
 - 📍 Based in **Pathum Thani, Thailand**
 - 💼 **Focus:** full-stack software development and UI/UX design
-- 🗣️ **Languages:** Burmese (native) · English (intermediate) · Thai (conversational)
+- 🗣️ **Languages:** Burmese (native) · English (intermediate)
 
 ## 🚀 Featured projects
 
